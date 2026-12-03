@@ -67,6 +67,18 @@ welcome();
 //But function hoisting not work in function expression. because, let and const both variables are can't be accessed before the initialization.
 
 //Anonymous Functions - It is a function without a name.
+const calculate = function(a,b){
+    return a+b;
+}  
+//we are storing it inside the variable calculate. 
 
+console.log(calculate(10,20)); //30
+//In many cases, we don't need to create a separate function, we can directly pass a function when it is needed.
+
+//Default Parameters - Calling a function without passing any value, it will take the default value.
+function greets(name){
+    console.log("hello " + name);
+}
+greets(); //Hello undefined. because, we didn't pass any value to the function. But, if we pass any value, it will print that value.
 
 
